@@ -1,0 +1,64 @@
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Outfit", "Inter", sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--text-primary);
+  background-color: var(--bg-dark);
+  background-image:
+    radial-gradient(ellipse 70% 55% at 5% 5%, rgba(64, 128, 240, 0.13) 0%, transparent 50%),
+    radial-gradient(ellipse 50% 40% at 95% 95%, rgba(16, 185, 129, 0.09) 0%, transparent 50%),
+    radial-gradient(ellipse 40% 30% at 70% 25%, rgba(34, 211, 238, 0.05) 0%, transparent 40%),
+    radial-gradient(var(--dot-color) var(--dot-size), transparent var(--dot-size)),
+    radial-gradient(var(--dot-color) var(--dot-size), transparent var(--dot-size));
+  background-size:
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    var(--dot-space) var(--dot-space),
+    var(--dot-space) var(--dot-space);
+  background-position:
+    0 0,
+    0 0,
+    0 0,
+    0 0,
+    calc(var(--dot-space) / 2) calc(var(--dot-space) / 2);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--accent-blue);
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+a:hover {
+  color: var(--accent-cyan);
+  text-decoration: none;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.18);
+}

@@ -1,0 +1,13 @@
+# Sensitive environment variables — NEVER commit these
+.env
+src/main/resources/application-local.properties
+
+# Maven build output
+target/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store

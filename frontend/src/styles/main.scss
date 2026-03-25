@@ -1,0 +1,9 @@
+@use "sass:meta";
+@use "./theme" as *;
+@import "bootstrap/scss/bootstrap";
+@include meta.load-css("./base");
+@include meta.load-css("./utilities");
+@include meta.load-css("./layout");
+@include meta.load-css("./forms");
+@include meta.load-css("./components");
+@include meta.load-css("./pages");

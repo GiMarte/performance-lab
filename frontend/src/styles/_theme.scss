@@ -1,0 +1,63 @@
+$pl-bg-dark: #070c18;
+$pl-bg-card: rgba(11, 17, 30, 0.82);
+$pl-bg-dropdown: #0c1420;
+$pl-bg-tabs: rgba(7, 12, 24, 0.65);
+$pl-text-primary: #dde5ef;
+$pl-text-secondary: #4e6480;
+$pl-accent-blue: #4080f0;
+$pl-accent-cyan: #22d3ee;
+$pl-accent-glow: rgba(64, 128, 240, 0.38);
+$pl-accent-cyan-glow: rgba(34, 211, 238, 0.2);
+$pl-success: #10b981;
+$pl-warning: #f59e0b;
+$pl-danger: #ef4444;
+$pl-border: rgba(255, 255, 255, 0.06);
+$pl-border-hi: rgba(255, 255, 255, 0.11);
+
+$primary: $pl-accent-blue;
+$secondary: $pl-text-secondary;
+$success: $pl-success;
+$warning: $pl-warning;
+$danger: $pl-danger;
+$light: $pl-text-primary;
+$dark: $pl-bg-dark;
+$body-bg: $pl-bg-dark;
+$body-color: $pl-text-primary;
+$border-color: $pl-border;
+$font-family-sans-serif: "Outfit", "Inter", sans-serif;
+$font-family-monospace: "JetBrains Mono", "Courier New", monospace;
+$input-bg: rgba(255, 255, 255, 0.03);
+$input-color: $pl-text-primary;
+$input-border-color: $pl-border;
+$input-focus-bg: rgba(255, 255, 255, 0.05);
+$input-focus-border-color: rgba(64, 128, 240, 0.55);
+$input-placeholder-color: $pl-text-secondary;
+$input-focus-box-shadow:
+  0 0 0 3px rgba(64, 128, 240, 0.12),
+  0 0 14px rgba(64, 128, 240, 0.06);
+$btn-border-radius: 10px;
+$btn-font-weight: 500;
+$btn-focus-box-shadow: none;
+$btn-padding-y: 0.65rem;
+$btn-padding-x: 1.4rem;
+
+:root {
+  --bg-dark: #{$pl-bg-dark};
+  --bg-card: #{$pl-bg-card};
+  --bg-dropdown: #{$pl-bg-dropdown};
+  --bg-tabs: #{$pl-bg-tabs};
+  --text-primary: #{$pl-text-primary};
+  --text-secondary: #{$pl-text-secondary};
+  --accent-blue: #{$pl-accent-blue};
+  --accent-cyan: #{$pl-accent-cyan};
+  --accent-glow: #{$pl-accent-glow};
+  --accent-cyan-glow: #{$pl-accent-cyan-glow};
+  --success: #{$pl-success};
+  --warning: #{$pl-warning};
+  --danger: #{$pl-danger};
+  --border: #{$pl-border};
+  --border-hi: #{$pl-border-hi};
+  --dot-color: rgba(255, 255, 255, 0.018);
+  --dot-size: 1px;
+  --dot-space: 28px;
+}
